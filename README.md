@@ -64,11 +64,11 @@ O vídeo de demonstração do funcionamento do projeto está disponível no arqu
 |---|---|
 | `README.md` | Documentação principal do projeto |
 | `CodigoProjMicro.py` | Código da Raspberry Pi Pico em MicroPython |
-| `TrabalhoMicrocontrolador.aia` | Projeto do aplicativo no MIT App Inventor |
+| `App_Aeromodelo_Bluetooth.aia` | Projeto do aplicativo no MIT App Inventor |
 | `diagrama_de_blocos_aeromodelo_bluetooth.png` | Diagrama de blocos do sistema |
 | `demonstracao.mp4` | Vídeo demonstrativo do projeto |
 | `lista_de_materiais.md` | Lista de materiais em Markdown |
-| `trava_servo_sup.STL` | Peça modelada no SolidWorks |
+| `trava servo sup.STL` | Peça modelada no SolidWorks |
 
 ## Código da Raspberry Pi Pico
 
