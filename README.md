@@ -105,7 +105,7 @@ Funções principais do aplicativo:
 ### Aplicativo
 
 1. Abrir o MIT App Inventor.
-2. Importar o arquivo `TrabalhoMicrocontrolador.aia`.
+2. Importar o arquivo `App_Aeromodelo_Bluetooth.aia`.
 3. Compilar ou instalar o aplicativo no celular.
 4. Parear o celular com o módulo Bluetooth.
 5. Abrir o app e conectar pelo botão de conexão Bluetooth.
